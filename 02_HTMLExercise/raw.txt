@@ -1,0 +1,63 @@
+HTML Format - Showcase - Target Doc
+A compact document to replicate using raw text + HTML tags
+
+Introduction | TextFormat | Lists | Code | Table | Image | Links | Other |
+hftm Logo
+
+1. Introduction
+This file serves as the target document you will recreate by taking unformatted text and applying HTML tags such as <h1>, <p>, <a>, <ul>, <ol>, <table>, <img> and more. Use also the semantic tags as <header>, <nav>, <main>, <article>, <section>, <aside>, <footer>.
+
+2. Inline formatting
+Use the following inline styles when converting to HTML:
+bold italic underline and the same with modern tags: bold italic underline and also strikethrough
+Also try highlighted text, Code with non-proportional font 00001111.
+Use superscript and subscript for mathematical, physical or chemical expressions:
+E = mc2
+v(t) = v0 + a·t
+H2O and CO2
+
+3. Lists
+Key tasks (unordered):
+Import raw text.
+Apply semantic HTML tags.
+Validate and test accessibility.
+Provide alt text for images.
+Use headings in order (h1→h6).
+Milestones (ordered):
+Draft the structure.
+Map text to tags.
+Style with CSS (optional).
+Prefer classes over inline styles.
+Run final checks.
+Tip: Use one <main> per page, keep heading levels consecutive, and ensure all images have meaningful alt text.
+
+4. Code Block
+
+          for (let i = 0; i < 10; i++) {
+            console.log("Hello World");
+          }
+        
+5. Tables
+Basic semantic elements.
+Element	Purpose	Example	Notes
+<header>	Introductory content	Site-wide banner	One per section
+<nav>	Navigation links	<ul><li>Home</li>…	Use landmarks
+<main>	Main content	Article body	One per page
+6. Image with Caption
+hftm logo
+Abbildung 1: Logo der hftm.
+7. Links
+Internal link: Back to top
+
+External link: MDN Web Docs
+
+Email link: contact@example.com
+
+8. Other Elements
+ Task completed
+Name: 
+
+ Battery: 
+
+More Details
+Hidden content under the arrow !

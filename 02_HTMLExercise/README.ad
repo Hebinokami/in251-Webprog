@@ -1,0 +1,12 @@
+# HTML Exercise
+This is a task for the first development of an HTML page and searching, using and learning the simple tags.
+
+## Task definition
+There is the file `raw.txt` with the pure text, to copy, and the PDF `target.pdf`, which shows how the page should look like.
+The task is to create an `index.html` file. Use the live preview function of VS Code to test the page and compare it with the PDF.
+Do not use CSS, even if you already know it.
+
+## Social form
+Individual work or in a group.
+
+## Notes

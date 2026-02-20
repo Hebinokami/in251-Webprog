@@ -1,0 +1,68 @@
+= HTML Example Site
+:icons: font
+:sectnums:
+//:toc:
+
+This folder contains the `index.html` file.  
+It is a simple HTML page that demonstrates what plain HTML looks like.
+
+TIP: Open the `index.html` file and preview it in VS Code with the command:  
+`Open Preview to the Side`.
+
+Below is a thematically grouped list of HTML elements and useful *W3Schools* resources.  
+You can test what you learn directly in `index.html` and instantly observe the result in the preview.
+
+=== What are HTML tags and how is HTML structured?
+  * link:https://www.w3schools.com/html/html_intro.asp[Basic elements]
+  * link:https://www.w3schools.com/html/html_basic.asp[Basic examples]
+  * link:https://www.w3schools.com/html/html_elements.asp[HTML elements]
+  * link:https://www.w3schools.com/html/html_attributes.asp[HTML attributes]
+  * link:https://www.w3schools.com/html/html_comments.asp[Comments]
+
+=== Content Elements
+
+* link:https://www.w3schools.com/html/html_headings.asp[Headings]
+* link:https://www.w3schools.com/html/html_paragraphs.asp[Paragraphs]
+* link:https://www.w3schools.com/html/html_formatting.asp[Formatting]
+* link:https://www.w3schools.com/html/html_quotation_elements.asp[Quote elements] 
+* link:https://www.w3schools.com/html/html_links.asp[Links] 
+* link:https://www.w3schools.com/html/html_images.asp[Images] 
+* link:https://www.w3schools.com/html/html_tables.asp[Tables] 
+* link:https://www.w3schools.com/html/html_lists.asp[Lists] 
+* link:https://www.w3schools.com/html/html_entities.asp[Entities]  (Good to know) 
+* link:https://www.w3schools.com/html/html_symbols.asp[Symbols] (Good to know) 
+
+=== Meta Elements
+
+* link:https://www.w3schools.com/html/html_head.asp[Head] 
+* link:https://www.w3schools.com/html/html_favicon.asp[Favicon] 
+* link:https://www.w3schools.com/html/html_page_title.asp[Page Title] 
+
+=== Semantics and Layout
+
+* link:https://www.youtube.com/watch?v=V6BR9DrmUQA[Web 3.0 (YouTube)] 
+* link:https://www.w3schools.com/html/html5_semantic_elements.asp[Semantics] 
+* link:https://www.w3schools.com/html/html_blocks.asp[Inline vs Block] 
+* link:https://www.w3schools.com/html/html_div.asp[Div] 
+* link:https://www.w3schools.com/html/html_layout.asp[Layout] (Theory only - CSS will follow later)  
+
+=== Referencing
+
+* link:https://www.w3schools.com/html/html_classes.asp[Classes] 
+* link:https://www.w3schools.com/html/html_id.asp[IDs] 
+
+=== Forms (for the server-side part)
+
+* link:https://www.w3schools.com/html/html_forms.asp[Form] 
+* link:https://www.w3schools.com/html/html_forms_attributes.asp[Action Attributes] 
+* link:https://www.w3schools.com/html/html_form_elements.asp[Form Elements] 
+* link:https://www.w3schools.com/html/html_form_input_types.asp[Form Input Types] 
+* link:https://www.w3schools.com/html/html_form_attributes.asp[Input Attributes] 
+* link:https://www.w3schools.com/html/html_form_attributes_form.asp[Form Attributes] 
+
+=== Practice / Testing
+ 
+* link:https://www.w3schools.com/html/html_exercises.asp[Test your knowledge] 
+
+= Video Tutorial
+* https://youtu.be/it1rTvBcfRg&list=PLP9IO4UYNF0VdAajP_5pYG-jG2JRrG72s[W3schools HTML Video - Tutorial ] 
