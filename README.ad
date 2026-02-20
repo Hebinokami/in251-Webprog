@@ -1,8 +1,10 @@
 == Willkommen
 
+
 Willkommen zum begleitenden Git Repo zum Kurs: +
+
 
 === *IN251 - Programming Basics and Web Technologies* +
 
-link:01_HTMLExample/README.ad[01_HTMLExample] - zur Erklärung von HTML
-link:02_HTMLExercise/README.ad[02_HTMLExercise] - Aufgabe zu HTML
+link:01_HTMLExample/README.ad[01_HTMLExample] - zur Erklärung von HTML +
+link:02_HTMLExercise/README.ad[02_HTMLExercise] - Aufgabe zu HTML +
