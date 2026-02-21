@@ -4,6 +4,7 @@ This is a task for the first development of an HTML page and searching, using an
 ## Task definition
 There is the file `raw.txt` with the pure text, to copy, and the PDF `target.pdf`, which shows how the page should look like.
 The task is to create an `index.html` file. Use the live preview function of VS Code to test the page and compare it with the PDF.
+Use the actual know-how inclusive the semantic tags.
 Do not use CSS, even if you already know it.
 
 ## Social form
