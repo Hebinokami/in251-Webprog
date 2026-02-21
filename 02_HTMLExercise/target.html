@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Format - Showcase - Target Doc</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 900px; margin: 0 auto; padding: 20px; }
+        nav { margin-bottom: 20px; background: #f4f4f4; padding: 10px; }
+        nav a { margin-right: 10px; text-decoration: none; color: #0066cc; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        pre { background-color: #f8f8f8; padding: 15px; border: 1px solid #ddd; overflow-x: auto; }
+        code { font-family: Consolas, monospace; background: #eee; padding: 2px 4px; border-radius: 3px; }
+        pre code { background: none; padding: 0; }
+        aside { background-color: #e7f3fe; border-left: 6px solid #2196F3; padding: 10px; margin: 15px 0; }
+        figure { margin: 20px 0; }
+        figcaption { font-style: italic; color: #555; margin-top: 5px; }
+        footer { margin-top: 40px; padding-top: 10px; border-top: 1px solid #ccc; font-size: 0.9em; text-align: center;}
+    </style>
+</head>
+<body>
+
+    <header id="top">
+        <center>
+            <h1>HTML Format - Showcase - Target Doc</h1>
+            <p>A compact document to replicate using raw text + HTML tags</p>
+            <nav>
+                <a href="#intro">Introduction</a> |
+                <a href="#inline">TextFormat</a> |
+                <a href="#lists">Lists</a> |
+                <a href="#code">Code</a> |
+                <a href="#tables">Table</a> |
+                <a href="#image">Image</a> |
+                <a href="#links">Links</a> |
+                <a href="#other">Other</a> |           
+            </nav>
+            <hr>
+            <img src="html5.png" alt="html5 logo" style="height: 120px; vertical-align: middle;">
+        </center>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>1. Introduction</h2>
+            <p>This file serves as the target document you will recreate by taking unformatted text and applying HTML tags such as <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;a&gt;</code>, <code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;table&gt;</code>, <code>&lt;img&gt;</code> and more.</p>
+            <p>Use also the semantic tags as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>.</p>
+        </section>
+
+        <section id="inline">
+            <h2>2. Inline formatting</h2>
+            <p>Use the following inline styles when converting to HTML:</p>
+            <p>
+                <b>bold</b> <i>italic</i> <u>underline</u> and the same with modern tags: 
+                <strong>bold</strong> <em>italic</em> <ins>underline</ins> and also <del>strikethrough</del>
+            </p>
+            <p>Also try <mark>highlighted text</mark>, Code with non-proportional font <code>00001111</code>.</p>
+            
+            <p>Use superscript and subscript for mathematical, physical or chemical expressions:</p>
+            <p>E=mc<sup>2</sup></p>
+            <p>v(t)=v<sub>0</sub>+a&middot;t &nbsp; x<sub>i</sub><sup>2</sup>+y<sub>i</sub><sup>2</sup></p>
+            <p>H<sub>2</sub>O and CO<sub>2</sub></p>
+        </section>
+
+        <section id="lists">
+            <h2>3. Lists</h2>
+            <p> <strong>Key Tasks (unordered):</strong></p>
+            <ul>
+                <li>Import raw text.</li>
+                <li>Apply semantic HTML tags.</li>
+                <li>Validate and test accessibility.</li>
+                <li>Provide alt text for images.</li>
+                <li>Use headings in order (h1&rarr;h6).</li>
+            </ul>
+
+            <p> <strong>Milestones (ordered):</strong></p>
+            <ol>
+                <li>Draft the structure.</li>
+                <li>Map text to tags.</li>
+                <li>Style with CSS (optional).
+                    <ol>
+                        <li>Prefer classes over inline styles.</li>
+                    </ol>
+                </li>
+                <li>Run final checks.</li>
+            </ol>
+
+            <aside>
+                Tip: Use one <code>&lt;main&gt;</code> per page, keep heading levels consecutive, and ensure all images have meaningful alt text.
+            </aside>
+        </section>
+
+        <section id="code">
+            <h2>4. Code Block</h2>
+<pre><code>for (let i = 0; i &lt; 10; i++) {
+    console.log("Hello World");
+}</code></pre>
+        </section>
+
+        <section id="tables">
+            <h2>5. Tables</h2>
+            <center>
+                <p>Basic semantic elements.</p>
+            </center>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Element</th>
+                        <th>Purpose</th>
+                        <th>Example</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;header&gt;</code></td>
+                        <td>Introductory content</td>
+                        <td>Site-wide banner</td>
+                        <td>One per section</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;nav&gt;</code></td>
+                        <td>Navigation links</td>
+                        <td><code>&lt;ul&gt;&lt;li&gt;Home&lt;/li&gt;...</code></td>
+                        <td>Use landmarks</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;main&gt;</code></td>
+                        <td>Main content</td>
+                        <td>Article body</td>
+                        <td>One per page</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="image">
+            <h2>6. Image with Caption</h2>
+            <figure>
+                <img src="hftm.svg" alt="Logo der hftm - höhere fachschule technik mittelland" style="height: 120px; vertical-align: middle;">
+
+                <figcaption>Abbildung 1: Logo der hftm.</figcaption>
+            </figure>
+        </section>
+
+        <section id="links">
+            <h2>7. Links</h2>
+            <p>Internal link: <a href="#top">Back to top</a></p>
+            <p>External link: <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></p>
+            <p>Email link: <a href="mailto:contact@example.com">contact@example.com</a></p>
+        </section>
+
+        <section id="other">
+            <h2>8. Other Elements</h2>
+            <p>
+                <label>
+                    <input type="checkbox" checked> ✔ Task completed
+                </label>
+            </p>
+            <p>
+                <label for="userName">Name:</label>
+                <input type="text" id="userName" name="userName">
+            </p>
+            <p>
+                <button type="button">Click Me</button>
+            </p>
+            <p>
+                <label for="batteryMeter">Battery:</label>
+                <meter id="batteryMeter" value="0.8" min="0" max="1">80%</meter>
+            </p>
+            <details>
+                <summary>More Details</summary>
+                <p>Hier verstecken sich die weiteren Details, die beim Ausklappen sichtbar werden.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Alain Rohr</p>
+    </footer>
+
+</body>
+</html>
