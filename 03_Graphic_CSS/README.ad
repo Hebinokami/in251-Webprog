@@ -1,0 +1,62 @@
+= CSS Example Site
+
+:sectnums:
+
+Below is a thematically grouped list of CSS topics with links to W3Schools. You can try what you learn directly in style.css or the corresponding HTML and immediately observe the effect in the preview.
+
+=== What is CSS and how does it work with HTML?
+
+https://www.w3schools.com/css/css_intro.asp[Introduction] +
+https://www.w3schools.com/css/css_syntax.asp[Syntax] +
+https://www.w3schools.com/css/css_selectors.asp[Selectors] +
+https://www.w3schools.com/css/css_pseudo_classes.asp[Pseudo-classes] + 
+https://www.w3schools.com/css/css_pseudo_elements.asp[Pseudo-elements] +
+https://www.w3schools.com/css/css_specificity.asp[Specificity] +
+https://www.w3schools.com/css/css_howto.asp[Including CSS in HTML] +
+https://www.w3schools.com/css/css_units.asp[Units] +
+https://www.w3schools.com/css/css_comments.asp[Comments] +
+
+=== The Box Model
+
+https://www.w3schools.com/css/css_boxmodel.asp[Box Model] +
+https://www.w3schools.com/css/css_dimension.asp[height/width] + 
+https://www.w3schools.com/css/css_max-width.asp[max-width] +
+https://www.w3schools.com/css/css_padding.asp[padding] +
+https://www.w3schools.com/css/css_margin.asp[margins] +
+https://www.w3schools.com/css/css_border.asp[borders] +
+https://www.w3schools.com/css/css_background.asp[background] +
+https://www.w3schools.com/css/css_image_transparency.asp[opacity] +
+https://www.w3schools.com/css/css_display_visibility.asp[display] +
+https://www.w3schools.com/css/css_float.asp[float] +
+https://www.w3schools.com/css/css_align.asp[align] +
+https://www.w3schools.com/css/css_positioning.asp[position] +
+https://www.w3schools.com/css/css_overflow.asp[overflow] +
+
+=== Text
+https://www.w3schools.com/css/css_text.asp[color] +
+https://www.w3schools.com/css/css_text_align.asp[align] +
+https://www.w3schools.com/css/css_text_decoration.asp[decoration] +
+https://www.w3schools.com/css/css_text_spacing.asp[spacing] +
+https://www.w3schools.com/css/css_font.asp[font-family] +
+https://www.w3schools.com/css/css_font_style.asp[font-style] +
+https://www.w3schools.com/css/css_font_size.asp[font-size] +
+https://www.w3schools.com/css/css_font_websafe.asp[Web safe] +
+https://www.w3schools.com/css/css_font_fallbacks.asp[Fallbacks] +
+https://www.w3schools.com/css/css_font_pairings.asp[Pairings] +
+
+=== Layout
+
+https://www.w3schools.com/css/css_website_layout.asp[Layout] +
+https://www.w3schools.com/css/css_navbar.asp[Navbar] +
+
+=== Special Elements
+
+https://www.w3schools.com/css/css_link.asp[Links] +
+https://www.w3schools.com/css/css_table.asp[Tables] +
+https://www.w3schools.com/css/css_dropdowns.asp[Dropdowns] +
+https://www.w3schools.com/css/css_form.asp[Forms] +
+https://www.w3schools.com/css/css_counters.asp[Counters]
+
+
+= Video Tutorial
+https://www.youtube.com/playlist?list=PLP9IO4UYNF0UCaUSF3XNZ1U9f01E5h5PM[CSS Video Tutorial]

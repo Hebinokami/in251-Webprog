@@ -1,8 +1,0 @@
-image: busybox
-pages:
-  stage: deploy
-  script:
-    - test -f public/index.html
-  artifacts:
-    paths:
-      - public
