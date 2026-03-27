@@ -1,0 +1,22 @@
+= CSS Layout
+
+== Learning 
+
+1. Use a chatbot to find out which CSS-Technologie is best for layouting, and why.
+2. Look at the theory on w3schools regarding the https://www.w3schools.com/css/css_grid.asp[founding technology] or watch the following video: + 
+https://www.youtube.com/watch?v=JYfiaSKeYhE[The Only Grid Tutorial You'll Ever Need!]
+
+== Excercise
+
+[source,html]
+----
+include::basis.html[]
+----
+
+Add the CSS part of the basic structure above so that the content is displayed as in the following images depending on the window size. (mobile, tablet, desktop)
+
+In the desktop view, the navigation has a fixed width in px, otherwise everything is dynamic.
+
+image::img/mobile.jpg[width=340px]
+image::img/tablet.jpg[width=500px]
+image::img/desktop.jpg[width=800px]

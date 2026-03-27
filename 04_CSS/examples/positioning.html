@@ -1,0 +1,390 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS position Beispiele - static, relative, absolute, fixed, sticky</title>
+
+  <style>
+    :root{
+      --bg: #f7f7f7;
+      --grid: rgba(0,0,0,0.06);
+      --text: #111;
+      --muted: #555;
+
+      --static: #d4d4ff;
+      --relative: #d4ffd4;
+      --absolute: #ffd4d4;
+      --fixed: #fff4c4;
+      --sticky: #d6f7ff;
+
+      --card: #fff;
+      --border: #111;
+      --radius: 12px;
+      --shadow: 0 4px 18px rgba(0,0,0,0.12);
+    }
+
+    /* Grundlayout + dezentes Raster fuer Orientierung */
+    body{
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px;
+      line-height: 1.55;
+
+      /* Hintergrundraster: macht Positionen leichter vergleichbar */
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    h1{
+      margin: 0 0 10px 0;
+      font-size: 1.6rem;
+    }
+
+    p{
+      max-width: 900px;
+      color: var(--muted);
+      margin: 8px 0 12px 0;
+    }
+
+    .section{
+      max-width: 980px;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 18px;
+      margin: 18px 0;
+      border: 1px solid rgba(0,0,0,0.12);
+    }
+
+    .section h2{
+      font-size: 1.15rem;
+      margin: 0 0 10px 0;
+    }
+
+    .flow{
+      border: 1px dashed rgba(0,0,0,0.3);
+      border-radius: 10px;
+      padding: 14px;
+      background: rgba(255,255,255,0.65);
+    }
+
+    .hint{
+      font-size: 0.95rem;
+      color: #333;
+      background: rgba(0,0,0,0.04);
+      border: 1px solid rgba(0,0,0,0.08);
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+
+    /* Einheitliche Demo-Box */
+    .demo{
+      width: 320px;
+      padding: 12px;
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      margin: 14px 0;
+      font-weight: 700;
+      position: static; /* Default */
+      box-shadow: 0 2px 10px rgba(0,0,0,0.10);
+    }
+
+    .demo small{
+      display: block;
+      font-weight: 500;
+      color: rgba(0,0,0,0.7);
+      margin-top: 4px;
+    }
+
+    /* Platzhalterblock um Layoutfluss sichtbar zu machen */
+    .filler{
+      height: 48px;
+      border: 2px dashed rgba(0,0,0,0.25);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      color: rgba(0,0,0,0.5);
+      background: rgba(255,255,255,0.55);
+      margin: 10px 0;
+      font-weight: 700;
+    }
+
+    /* 1) static */
+    .static-box{ background: var(--static); }
+
+    /* 2) relative - wir zeigen bewusst die "urspruengliche Position" */
+    .relative-slot{
+      width: 320px;
+      height: 82px;
+      border-radius: 10px;
+      border: 2px dashed rgba(0,0,0,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(0,0,0,0.55);
+      font-weight: 800;
+      background: rgba(255,255,255,0.55);
+      position: relative;
+      margin: 14px 0;
+    }
+
+    .relative-box{
+      background: var(--relative);
+      position: relative;
+      left: 60px;  /* deutlicher */
+      top: 18px;   /* deutlicher */
+    }
+
+    /* 3) absolute - Container sichtbar + deutliches Ueberlagern */
+    .absolute-wrapper{
+      position: relative; /* Referenz fuer absolute */
+      width: 420px;
+      height: 170px;
+      border: 3px dashed rgba(0,0,0,0.45);
+      border-radius: 12px;
+      padding: 12px;
+      background: rgba(0,0,0,0.03);
+      margin: 14px 0;
+      overflow: hidden;
+    }
+
+    .absolute-wrapper .label{
+      font-weight: 800;
+      color: rgba(0,0,0,0.65);
+      margin-bottom: 6px;
+    }
+
+    .absolute-placeholder{
+      width: 320px;
+      height: 82px;
+      border: 2px dashed rgba(0,0,0,0.25);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      color: rgba(0,0,0,0.55);
+      background: rgba(255,255,255,0.55);
+      font-weight: 800;
+      margin-top: 10px;
+    }
+
+    .absolute-box{
+      position: absolute;
+      top: 68px;
+      left: 210px; /* laesst es klar ueberschneiden */
+      width: 220px;
+      height: 70px;
+      background: var(--absolute);
+      border: 2px solid #cc0000;
+      padding: 8px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+      z-index: 2;
+    }
+
+    .absolute-box small{
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    /* 4) fixed - bewusst groesser und auffaellig */
+    .fixed-box{
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      width: 220px;
+      background: var(--fixed);
+      padding: 12px 12px;
+      border: 2px solid #f08c00;
+      border-radius: 12px;
+      text-align: left;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+      z-index: 999;
+    }
+
+    .fixed-box strong{
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* 5) sticky - klebt erst ab einem bestimmten Scrollpunkt */
+    .sticky-area{
+      height: 520px;
+      border-radius: 12px;
+      border: 2px dashed rgba(0,0,0,0.25);
+      background: rgba(255,255,255,0.55);
+      padding: 12px;
+      margin: 14px 0;
+      overflow: auto; /* wichtig: sticky wirkt auch in scroll-containern */
+    }
+
+    .sticky-box{
+      position: sticky;
+      top: 10px; /* klebt innerhalb des Containers */
+      background: var(--sticky);
+      border: 2px solid #0096b4;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-weight: 800;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.16);
+      z-index: 5;
+    }
+
+    .sticky-area .block{
+      height: 88px;
+      border-radius: 12px;
+      border: 1px solid rgba(0,0,0,0.12);
+      background: rgba(0,0,0,0.03);
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      color: rgba(0,0,0,0.55);
+      font-weight: 800;
+      margin-top: 12px;
+    }
+
+    /* Mobile */
+    @media (max-width: 520px){
+      .demo, .relative-slot, .absolute-placeholder{
+        width: 100%;
+      }
+      .absolute-wrapper{
+        width: 100%;
+      }
+      .fixed-box{
+        width: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>CSS position - Unterschiede sichtbar gemacht</h1>
+  <p>
+    Dieses Beispiel zeigt klar, wie sich <code>static</code>, <code>relative</code>, <code>absolute</code>, <code>fixed</code> und <code>sticky</code> verhalten.
+    Du siehst bewusst Platzhalter und Ueberlagerungen, damit der Unterschied sofort auffaellt.
+  </p>
+
+  <!-- 4) FIXED ist immer sichtbar -->
+  <div class="fixed-box">
+    <strong>fixed</strong>
+    bleibt beim Scrollen sichtbar<br>
+    <small>(oben rechts, aus dem Dokumentfluss)</small>
+  </div>
+
+  <div class="section">
+    <h2>1) static - normaler Dokumentfluss</h2>
+    <div class="flow">
+      <div class="filler">Normaler Inhalt (vorher)</div>
+
+      <div class="demo static-box">
+        static
+        <small>nimmt Platz ein, nichts wird verschoben</small>
+      </div>
+
+      <div class="filler">Normaler Inhalt (nachher)</div>
+
+      <div class="hint">
+        Merke: <b>static</b> ist der Standard. Das Element sitzt im Layout genau dort, wo es im HTML steht.
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>2) relative - bleibt im Fluss, aber wird sichtbar verschoben</h2>
+    <div class="flow">
+      <div class="filler">Normaler Inhalt (vorher)</div>
+
+      <div class="relative-slot">
+        Urspruenglicher Platz (bleibt reserviert)
+        <div class="demo relative-box">
+          relative
+          <small>visuell verschoben: left + top</small>
+        </div>
+      </div>
+
+      <div class="filler">Normaler Inhalt (nachher)</div>
+
+      <div class="hint">
+        Merke: <b>relative</b> behaelt seinen Platz im Dokumentfluss,
+        aber die Box wird <b>visuell verschoben</b>. Der Platzhalter zeigt, dass der Raum trotzdem reserviert bleibt.
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>3) absolute - aus dem Fluss entfernt, Position relativ zum Container</h2>
+    <div class="flow">
+      <div class="filler">Normaler Inhalt (vorher)</div>
+
+      <div class="absolute-wrapper">
+        <div class="label">Container: position: relative (Bezugssystem)</div>
+
+        <div class="absolute-placeholder">
+          Hier waere der Fluss, aber ...
+        </div>
+
+        <div class="absolute-box">
+          absolute
+          <small>liegt frei im Container (top/left)</small>
+        </div>
+      </div>
+
+      <div class="filler">Normaler Inhalt (nachher)</div>
+
+      <div class="hint">
+        Merke: <b>absolute</b> ist <b>nicht im Dokumentfluss</b>. Deshalb reserviert es keinen Platz.
+        Es kann andere Elemente ueberdecken (hier sichtbar durch die Ueberlagerung).
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>4) fixed - bleibt immer sichtbar beim Scrollen</h2>
+    <div class="flow">
+      <p>
+        Scrolle nach unten. Das fixe Element bleibt oben rechts stehen, egal wie weit du scrollst.
+      </p>
+
+      <div class="hint">
+        Merke: <b>fixed</b> ist wie absolute, aber bezogen auf den <b>Viewport</b> (Fenster) und nicht auf einen Container.
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>5) sticky - klebt erst ab einem Scrollpunkt (innerhalb eines Containers)</h2>
+    <div class="flow">
+      <p>
+        <code>sticky</code> ist eine Mischung aus normalem Fluss und fixiertem Verhalten:
+        Das Element scrollt zuerst normal mit - und bleibt dann am definierten Abstand (<code>top</code>) "kleben".
+      </p>
+
+      <div class="sticky-area">
+        <div class="sticky-box">
+          sticky
+          <small>(klebt ab top: 10px im Scroll-Container)</small>
+        </div>
+
+        <div class="block">Inhalt 1 (scrollen...)</div>
+        <div class="block">Inhalt 2</div>
+        <div class="block">Inhalt 3</div>
+        <div class="block">Inhalt 4</div>
+        <div class="block">Inhalt 5</div>
+        <div class="block">Inhalt 6</div>
+        <div class="block">Inhalt 7</div>
+        <div class="block">Inhalt 8</div>
+      </div>
+
+      <div class="hint">
+        Merke: <b>sticky</b> funktioniert nur, wenn der Parent scrollen kann (hier: <code>overflow: auto</code>)
+        oder wenn die Seite selbst gescrollt wird. Es bleibt aber <b>im Layoutfluss</b>.
+      </div>
+    </div>
+  </div>
+</body>

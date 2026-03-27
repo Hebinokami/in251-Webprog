@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flex Replacement</title>
+<style>
+  .row {
+    display: grid;
+    grid-auto-flow: column;   /*Key Element*/
+  
+ /* grid-auto-flow: row;   
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));  */
+    gap: 10px;
+    line-height: 20px;
+    overflow-x: auto;
+  }
+
+.button {
+  padding: 12px;
+  border-radius: 10px;
+  background: lightgray;
+  text-align: center;
+}
+
+.button:hover {
+  background: lightgreen;
+}
+
+.button:active {
+  background: lightpink;
+  transform: scale(0.9);     
+}
+</style>
+
+<div class="row">
+  <div class="button">A</div>
+  <div class="button">B</div>
+  <div class="button">C</div>
+  <div class="button">D</div>
+  <div class="button">E</div>
+  <div class="button">F</div>
+</div>
+</html>
