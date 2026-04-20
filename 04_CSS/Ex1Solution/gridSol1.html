@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Responsive Grid</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family: sans-serif; font-size:2em; text-align:center; line-height:4em;}
+
+    header{ background:LightCyan }
+    nav{ background:LightGreen }
+    section.section1{ background:LightBlue }
+    section.section2{ background:SkyBlue }
+    aside{ background:LightYellow }
+    footer{ background:Tomato }
+
+    /* container: mobile first = 1 column */
+      .container{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+      padding:10px;
+    }
+
+    /* Tablet: 2 columns */
+    @media (min-width:735px){
+      .container{ grid-template-columns: 1fr 1fr; }
+
+      header{ grid-column: 1 / -1; }   /* full width */
+      nav{ grid-column: 1; grid-row: auto / span 2; } /* left sidebar spans 2 rows */
+      section.section1{ grid-column: 2; } /* right column */
+      section.section2{ grid-column: 2; } /* right column */
+      aside{ grid-column: 1 / -1; }    /* full width below content */
+      footer{ grid-column: 1 / -1; }   /* full width */
+    }
+
+    /* Desktop: 3 columns */
+    @media (min-width:1068px){
+      .container{ grid-template-columns: 300px 1fr 1fr; }
+
+      header{ grid-column: 1 / -1; }   /* full width */
+      nav{ grid-column: 1; grid-row: auto / span 2; } /* left sidebar across two rows */
+      section.section1{ grid-column: 2; } /* middle column */
+      section.section2{ grid-column: 2; } /* middle column */
+      aside{ grid-column: 3; grid-row: 2 / span 2; } /* right column across two rows */
+      footer{ grid-column: 1 / -1; }   /* full width */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>header</header>
+    <nav>navigation</nav>
+    <section class="section1">section1</section>
+    <section class="section2">section2</section>
+    <aside>aside</aside>
+    <footer>footer</footer>
+  </div>
+</body>
+</html>

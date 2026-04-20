@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Responsive Grid</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {font-family: sans-serif; font-size: 2em; line-height: 2em; }
+    header {grid-area: header;background: LightCyan; }
+    nav {grid-area: nav;      background: LightGreen; }
+    section.section1 {grid-area: section1; background: LightBlue; }
+    section.section2 {grid-area: section2; background: SkyBlue; }
+    aside {grid-area: aside; background: LightYellow; }
+    footer {grid-area: footer; background: Tomato; }
+
+    .container {
+      display: grid;
+      /* Mobile-first: einspaltig mit Areas */
+      grid-template-areas: "header" "nav" "section1" "section2" "aside" "footer";
+      grid-template-columns: 1fr;
+      gap: 10px;
+      /* statt grid-gap */
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* Tablet */
+    @media (min-width: 735px) {
+      .container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+          "header header"
+          "nav section1"
+          "nav section2"
+          "aside aside"
+          "footer footer";
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 1068px) {
+      .container {
+        grid-template-columns: 300px 1fr 1fr;
+        grid-template-areas:
+          "header header header"
+          "nav section1 aside"
+          "nav section2 aside"
+          "footer footer footer";
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>header</header>
+    <nav>navigation</nav>
+    <section class="section1">section1</section>
+    <section class="section2">section2</section>
+    <aside>aside</aside>
+    <footer>footer</footer>
+  </div>
+</body>
+
+</html>
