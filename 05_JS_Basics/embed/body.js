@@ -1,0 +1,1 @@
+console.log('External script in body after page');

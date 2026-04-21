@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+    <script>
+        // Difference in declaration and assignment
+        var x = 10;       // `var` allows declaration and later reassignment
+        let y = 20;       // `let` also allows declaration and later reassignment
+        const z = 30;     // `const` requires declaration with initialization, no reassignment
+
+        x = 15;           // valid, x is now 15
+        y = 25;           // valid, y is now 25
+        // z = 35;        // invalid, throws an error because `const` cannot be reassigned
+
+        console.log(x, y, z); // Output: 15 25 30
+
+        // Difference in scope
+        function scopeTest() {
+            if (true) {
+                var a = 1;     // `var` has function or global scope
+                let b = 2;     // `let` has block scope
+                const c = 3;   // `const` also has block scope
+            }
+            console.log(a);   // valid, a is defined within the function
+            // console.log(b); // invalid, throws an error, b is only defined inside the block
+            // console.log(c); // invalid, throws an error, c is only defined inside the block
+        }
+
+        scopeTest();
+
+        // Hoisting differences
+        console.log(m); // Output: undefined, `var` is hoisted and is in scope before the declaration
+        // console.log(n); // invalid, throws an error, `let` variable not defined yet
+        // console.log(o); // invalid, throws an error, `const` variable not defined yet
+
+        var m = 100;
+        let n = 200;
+        const o = 300;
+
+        // Redeclaration of variables
+        var p = 10;
+        var p = 20; // valid, `var` allows redeclaration
+        console.log(p); // Output: 20
+
+        let q = 30;
+        // let q = 40; // invalid, `let` does not allow redeclaration within the same scope
+        console.log(q);
+
+        const r = 50;
+        // const r = 60; // invalid, `const` does not allow redeclaration
+        console.log(r);
+    </script>
+
+</head>
+
+<body>
+    <h1>JavaScript Variables: var, let, const</h1>
+    <p>Open the console to see the output of the variable behavior demonstration.</p>
+</body>
+
+</html>

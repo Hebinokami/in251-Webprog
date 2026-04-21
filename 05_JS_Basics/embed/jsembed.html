@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <script>
+        var i = document.getElementById("myItem");
+        console.log("Internal js from head! " + i);
+    </script>
+    <script src="head.js"></script> <!--blocking-->
+    <script src="headasync.js" async></script>
+    <script src="headdefer.js" defer></script>
+</head>
+
+<body>
+    <p id="myItem">Hello World!</p>
+    
+    <button onclick="console.log('Inline js by event!')">
+        Click me
+    </button>
+
+    <script>
+        var i = document.getElementById("myItem");
+        console.log("Internal js from body!" + i);
+    </script>
+
+    <script src="body.js"></script> <!--blocking-->
+</body>
+
+</html>
