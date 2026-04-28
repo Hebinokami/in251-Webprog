@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <script>
+    let nr = 0;
+    let actGrade, sum = 0, average;
+
+    do {                                            //do
+      nr++;
+      actGrade = prompt("Enter grade" + nr + ": "); //input/enter grade nr x
+      sum = sum + 1*actGrade;                       //if grade valid then calculate sum 
+    } while (actGrade != "");                       //while entry is not empty
+    average = sum / (nr - 1);                       //calculate average
+    alert("Sum:" + sum + "\nAvg:" + average);       //output sum and average
+  </script>
+</body>
+</html>

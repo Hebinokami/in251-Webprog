@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <script>
+    let maxGrade = 0;
+    let actGrade, sum = 0, average;
+    maxGrade= prompt("Nr of grades?");
+    for(let i=1 ; i<=maxGrade ; i=i+1)
+    {                                               
+      do   //input/enter grade nr i
+      {
+        actGrade = 1*prompt("Enter grade " + i + ": ");
+      } while(actGrade > 6 || actGrade<1)
+      sum = sum + actGrade;                           //if grade valid then calculate sum 
+    }
+    average = sum / maxGrade;                         //calculate average
+    alert("Sum:" + sum + "\nAvg:" + average);         //output sum and average
+  </script>
+</body>
+</html>
