@@ -1,0 +1,24 @@
+<body>
+  <script>
+    const MIN = 1, MAX = 6, W_MAX = 1920, H_MAX = 1080, BAR = 40, SPACE = 10;
+    let nr = 1, sum = 0
+
+    // let cnv = document.createElement("canvas");    //Variant2 dyn page elem conventional
+    // cnv.width=800;
+    // cnv.height=600;
+    let cnv = Object.assign(document.createElement("canvas"), { width: W_MAX, height: H_MAX });
+    document.body.appendChild(cnv);
+    let ctx = cnv.getContext("2d");
+    do {
+      do {
+        actGrade = prompt("Enter grade:" + nr + ": ");   //input/enter grade nr x
+      } while (actGrade != "" && (actGrade < MIN || actGrade > MAX));
+      nr++;
+      sum = sum + 1 * actGrade;                         //if grade valid then calculate sum 
+      let x = nr * (BAR + SPACE);
+      ctx.fillRect(x, 0, BAR, actGrade * (H_MAX / MAX));
+    } while (actGrade != "");                           //while entry is not empty
+    average = sum / (nr - 1);                           //calculate average
+    alert("Sum:" + sum + "\nAvg:" + average);           //output sum and average
+  </script>
+</body>

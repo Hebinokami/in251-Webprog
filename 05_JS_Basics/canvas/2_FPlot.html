@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+
+    const WIDE_MAX = 800, HEIGHT_MAX = 600;
+    const DEG_MAX = 360;
+    let canvas = Object.assign(document.createElement("canvas"), { width: WIDE_MAX, height: HEIGHT_MAX });
+    document.body.appendChild(canvas);
+    let ctx = canvas.getContext("2d");
+
+    ctx.beginPath();
+    ctx.moveTo(0, HEIGHT_MAX / 2); // Start point in the middle of the height
+
+    for (let deg = 0; deg <= DEG_MAX; deg++) {
+      let rad = deg * Math.PI / 180; // Convert degrees to radians
+      let y = Math.sin(rad); // Sine y value between -1 and 1
+      let xScaled = (deg / DEG_MAX) * WIDE_MAX; // Scale x to WIDE_MAX
+      let yScaled = (y + 1) * (HEIGHT_MAX / 2); // Scale y: -1 to 1 → 0 to HEIGHT_MAX
+      ctx.lineTo(xScaled, yScaled);
+      ctx.stroke();
+    }
+
+  </script>
+</body>
+
+</html>
