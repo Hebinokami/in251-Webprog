@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    const MAX_VAL = 27648; // Maximum analog value (Siemens output range)
+    const MAX_VOLT = 10;   // Maximum voltage (10 V)
+
+    let analogVal = 13824;
+
+    let volt = (analogVal / MAX_VAL) * MAX_VOLT;
+
+    //alert("Analog value:   "+analogVal+"\ncorresponds to "+volt+" V");  //.toFixed(2)
+    console.log("Analog value:   " + analogVal + "\ncorresponds to " + volt + " V");  //.toFixed(2)
+  </script>
+</body>
+
+</html>
