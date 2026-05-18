@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body onload="testTemperature()">
+  <input type="range" id="i" min="34" max="42" step="0.1" size="4" oninput="testTemperature()">
+  <b id="tmp"></b> °C <br>
+  <input type="text" id="o" size="4"><br>
+  <meter id="bar" max="42" low="36" optimum="" high="37.5"></meter>
+</body>
+<script>
+  const i = document.getElementById('i');
+  const o = document.getElementById('o');
+  const bar = document.getElementById('bar');
+  const tmp = document.getElementById('tmp');
+
+  function testTemperature() {
+    let bodyTmp;
+    bodyTmp = i.value * 1;
+    bar.value = bodyTmp;
+
+    tmp.innerText = bodyTmp;
+    if (bodyTmp > 37) {
+      o.value = 'Fever';
+    } else if (bodyTmp < 36) {
+      o.value = 'Low';
+    } else {
+      o.value = 'Normal';
+    }
+  }
+</script>
+</html>

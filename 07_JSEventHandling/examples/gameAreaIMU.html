@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <strong id="alpha">Alpha: </strong> 
+  <strong id="beta">Beta:  </strong>  
+  <strong id="gamma">Gamma: </strong>
+<br>
+  <svg id="gameArea" width="800" height="600" style="background-color: lightskyblue">
+    <circle id="ball" cx="400" cy="300" r="25" fill="red" />
+  </svg>
+  <script>
+    let x = document.getElementById("gameArea").getAttribute("width")/2;
+    let y =   document.getElementById("gameArea").getAttribute("height")/2;
+    let ball = document.getElementById('ball');
+
+    function handleOrientation(event) {
+      document.getElementById('alpha').textContent = 'Alpha: ' + event.alpha.toFixed(1);
+      document.getElementById('beta').textContent = ' -----------  Beta: ' + event.beta.toFixed(1);
+      document.getElementById('gamma').textContent = ' ----------  Gamma: ' + event.gamma.toFixed(1);
+    }
+
+    const sensitivity = 10;
+    //window.addEventListener('deviceorientation', handleOrientation);
+
+    window.addEventListener('deviceorientation', (event) => {
+      handleOrientation(event);
+      let beta = event.beta - 60;
+      let gamma = event.gamma;
+
+      y += beta / sensitivity;
+      x += gamma / sensitivity;
+
+      if (x < 0) x = WIDTH;
+      if (x > WIDTH) x = 0;
+      if (y < 0) y = HEIGHT;
+      if (y > HEIGHT) y = 0;
+
+      ball.setAttribute('cx', x);
+      ball.setAttribute('cy', y);
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <svg id="gameArea" width="800" height="600" style="background-color: lightskyblue">
+    <circle id="ball" cx="400" cy="300" r="25" fill="red" style="color: rgba(231, 11, 66, 0.164)" />
+  </svg>
+  <script>
+    let x = document.getElementById("gameArea").getAttribute("width")/2;
+    let y =   document.getElementById("gameArea").getAttribute("height")/2;
+    let obj = document.getElementById('ball');
+
+    function moveCursor(event) {
+      const STEP = 10;
+
+      switch (event.key) {
+        case 'ArrowUp':
+          y = y - STEP;
+          break;
+        case 'ArrowDown':
+          y = y + STEP;
+          break;
+        case 'ArrowLeft':
+          x = x - STEP;
+          break;
+        case 'ArrowRight':
+          x = x + STEP;
+          break;
+      }
+      ball.setAttribute('cx', x);
+      ball.setAttribute('cy', y);
+    }
+
+    document.addEventListener('keydown', moveCursor);
+  </script>
+</body>
+
+</html>

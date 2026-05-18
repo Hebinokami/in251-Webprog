@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <p id="a"></p>
+  <p id="b"></p>
+  <p id="c"></p>
+
+  <script>
+    window.addEventListener('deviceorientation', (evt) => {
+      a.innerText = "Alpha: " + evt.alpha.toFixed(1);
+      b.innerText = "Beta: " + evt.beta.toFixed(1);
+      c.innerText = "Gamma: " + evt.gamma.toFixed(1);
+    });
+  </script>
+</body>
+
+</html>

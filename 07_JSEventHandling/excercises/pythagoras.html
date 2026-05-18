@@ -1,0 +1,54 @@
+<html>
+<head>
+  <script>
+    "use strict";
+
+    function pythagoras() {
+      const a = document.getElementById("sideA");
+      const b = document.getElementById("sideB");
+      const c = document.getElementById("sideC");
+      const res = document.getElementById("res");
+      const triangle = document.getElementById("triangle");
+
+      let output = "no calculation needed!!!";
+      let result = 0;
+
+      if (a.value === "") {
+        result = Math.sqrt(Number(c.value) * Number(c.value) - Number(b.value) * Number(b.value));
+        a.value = result;
+        output = "a = " + result;
+      } 
+      else if (b.value === "") {
+        result = Math.sqrt(Number(c.value) * Number(c.value) - Number(a.value) * Number(a.value));
+        b.value = result;
+        output = "b = " + result;
+      } 
+      else if (c.value === "") {
+        result = Math.sqrt(Number(a.value) * Number(a.value) + Number(b.value) * Number(b.value));
+        c.value = result;
+        output = "c = " + result;
+      }
+
+      triangle.setAttribute("points",`0,0 0,${a.value} ${b.value},${a.value}`);
+
+      res.innerText = output;
+    }
+  </script>
+</head>
+
+<body>
+  a: <input type="number" id="sideA" size="3"><br>
+  b: <input type="number" id="sideB" size="3"><br>
+  c: <input type="number" id="sideC" size="3"><br><br>
+
+  <input type="button" value="calc" onclick="pythagoras()"><br>
+  <hr>
+  Missing side:
+  <h4 id="res"></h4>
+  <svg width="400" height="400">
+    <polygon id="triangle"
+      points="0,0 0,20 20,20"
+      style="fill:rgb(0, 195, 255);stroke:black" />
+  </svg>
+</body>
+</html>

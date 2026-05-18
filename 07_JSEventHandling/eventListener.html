@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <input type="button" id="btn1" value="0" onclick="myBtnClick()">  <!-- static event variant -->
+  <input type="button" id="btn2" value="0">  <!-- dynamic event variant -->
+</body>
+<script> "use strict"
+  let btn1 = document.getElementById("btn1");
+  let btn2 = document.getElementById("btn2");
+
+  function myBtnClick() {
+    btn1.value++;
+  }
+
+  function myBtn2Click() {
+    btn2.value++;
+  }
+
+
+  //dynamic event variant 1
+  btn2.onclick = myBtn2Click; // no () for functions
+
+  // //dynamic event variant 2 (recommended)
+  // btn2.addEventListener("click", myBtn2Click); // no on and no () for functions
+
+  // anonymous function variant
+  //   btn2.onclick = function() {
+  // btn2.value++;
+  // }
+
+</script>
+
+</html>

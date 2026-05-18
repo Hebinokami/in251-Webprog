@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In-Out-Elements</title>
+</head>
+
+<body>
+  <label for="b1">Button on:</label>
+  <input type="button" value="on" id="b1" onclick="value='on'">
+  <label for="b2">Button off:</label>
+  <input type="button" value="off" id="b2" onclick="b1.value='on'">
+  <hr>
+  <label for="name">Name:</label>
+  <input type="text" id="name" size="8" onchange="alert(value)">
+  <hr>
+  <label for="number">Number (1-6):</label>
+  <input type="number" id="number" min="1" max="6" step="0.5" value="4">
+  <hr>
+  <label for="range">Slider (1-6):</label>
+  <input type="range" id="range" min="1" max="6" step="0.1">
+  <hr>
+  <label for="password">Password:</label>
+  <input type="password" id="password" size="6">
+  <hr>
+  <meter value="75" max="100" low="20" high="80">unsupported</meter>
+  <hr>
+  <textarea>Multiline Text to output, entry or edit</textarea>
+  <hr>
+  <input type="text" id="out" size="8">
+  <input type="button" value="<= copy <=" onclick="out.value=inp.value">
+  <input type="text" id="inp" value="hello" size="8">
+  <hr>
+</body>
+
+</html>

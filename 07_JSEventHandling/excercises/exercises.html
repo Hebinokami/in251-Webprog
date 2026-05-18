@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <b>Exercise 1 Password Cracker</b><br>
+  <input type="password" id="passwd">
+  <input type="button" value="crack" onclick="cracked.value=passwd.value">
+  <input type="text" id="cracked"><br>
+  
+  <b>Exercise 2 Direct Password Sniffer</b><br>
+  <input type="password" oninput="cracked1.value=value"> <!--try also the onchange Event-->
+  <input type="text" id="cracked1"><br>
+  
+  <b>Exercise 3 SliderValue</b><br>
+  <input type="range" id="slider" max="100" value="50" oninput="nr.value=value">
+  <input type="text" id="nr" max="0" value="100" oninput="slider.value=value"><br>
+  
+  <b>Exercise 4 Slider to Bar</b><br>
+  <input type="range" max="100" value="50" oninput="bar.value=value">
+  <meter id="bar" value="50" max="100" low="20" high="80" width="300">unsupported</meter><br>
+  
+  <b>Exercise 5 Image Size</b><br>
+  x <input type="range" id="x" max="800" value="50" oninput="image.width=value">
+  y <input type="range" id="y" max="600" value="50" oninput="image.height=value"><br>
+  <img id="image" src="../img/hftm.svg" onmouseover="image.width='200'"><br>
+  
+  <b>Exercise 6 SVG Rotation</b><br>
+  <input type="range" max="360" value="0" oninput="svg.getElementById('rect').setAttribute('transform','rotate('+value+',100,100)')" /><br>  
+  
+  <svg id="svg" width="200" height="200">
+    <rect id="rect" x="50" y="50" width="100" height="100" fill="blue"  transform="rotate(10,100,100)">
+  </svg>
+</body>
+</html>
