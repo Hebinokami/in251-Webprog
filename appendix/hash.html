@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>  //The "type=module" attribute would allows us to use top-level await in this script.
+    async function hashString(password) {
+      let hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(password)); //digest returns a Promise
+      let hashArray = Array.from(new Uint8Array(await hash)); //await could be also used here
+      let hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+      return hashHex;
+    }
+
+    async function main() {
+      const password = prompt("Enter a string to hash:");
+      const hash = await hashString(password);
+      alert(`SHA-256 hash: ${hash}`);
+    }
+
+    main();
+  </script>
+</body>
+
+</html>

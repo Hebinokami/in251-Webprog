@@ -1,0 +1,35 @@
+<style>
+  label {
+    display: inline-block;
+    width: 100px;
+  }
+</style>
+
+<label for="firstName">Vorname:</label>
+<input type="text" id="firstName"><br>
+
+<label for="lastName">Nachname:</label>
+<input type="text" id="lastName"><br>
+
+<label for="age">Alter:</label>
+<input type="number" id="age"><br>
+
+<label for="city">Wohnort:</label>
+<input type="text" id="city"><br><br>
+
+<input type="button" onclick="savePerson()">Add</input>
+
+<br><br>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Vorname</th>
+      <th>Nachname</th>
+      <th>Alter</th>
+      <th>Wohnort</th>
+    </tr>
+  </thead>
+  <tbody id="output">
+  </tbody>
+</table>

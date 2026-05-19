@@ -1,0 +1,28 @@
+= JS Repetition
+
+== JS Resources
+What is JS, and how do I include it? +
+https://www.w3schools.com/js/js_intro.asp[JS Introduction] +
+https://www.w3schools.com/js/js_whereto.asp[Embed] +
+https://www.w3schools.com/js/js_output.asp[Output] +
+https://www.w3schools.com/js/js_statements.asp[Statements] +
+https://www.w3schools.com/js/js_syntax.asp[Syntax] +
+
+=== Variables
+https://www.w3schools.com/js/js_variables.asp[Variables] +
+https://www.w3schools.com/js/js_operators.asp[Operators] +
+https://www.w3schools.com/js/js_datatypes.asp[Data types] +
+https://www.w3schools.com/js/js_strings.asp[Strings] +
+https://www.w3schools.com/js/js_string_methods.asp[String Methods] +
+https://www.w3schools.com/js/js_objects.asp[Objects]**incl. subpages +
+
+=== Logic
+https://www.w3schools.com/js/js_functions.asp[Functions] +
+https://www.w3schools.com/js/js_events.asp[Events] +
+https://www.w3schools.com/js/js_if_else.asp[If Else] +
+https://www.w3schools.com/js/js_switch.asp[Switch] +
+https://www.w3schools.com/js/js_loop_for.asp[Loops] +
+
+
+= Video Tutorial
+https://www.youtube.com/watch?v=zofMnllkVfI&list=PLP9IO4UYNF0WWmZpE3W33vVPRl2GvjEqz&index=1[JavaScript Video Tutorial]
